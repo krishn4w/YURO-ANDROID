@@ -92,7 +92,7 @@ class MainActivity : Activity() {
         super.onCreate(state)
         light=prefs.getBoolean("light",false)
         readerFit=prefs.getBoolean("readerFit",true)
-        window.setDecorFitsSystemWindows(false)
+        if(Build.VERSION.SDK_INT>=30)window.setDecorFitsSystemWindows(false)
         showTab(0)
     }
     private fun reset(title:String,nav:Boolean=true,scroll:Boolean=true,back:(()->Unit)?=null):Int{
@@ -104,6 +104,7 @@ class MainActivity : Activity() {
         shell=col()
         root.addView(shell,FrameLayout.LayoutParams(-1,-1))
         setContentView(root)
+        if(Build.VERSION.SDK_INT>=30){
         root.setOnApplyWindowInsetsListener{v,i->
             val bars=i.getInsets(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout())
             val ime=i.getInsets(WindowInsets.Type.ime())
@@ -114,6 +115,7 @@ class MainActivity : Activity() {
         window.insetsController?.setSystemBarsAppearance(
             if(light) WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS or WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS else 0,
             WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS or WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS)
+        }
         val bar=row().apply{setPadding(dp(18),dp(12),dp(18),dp(12))}
         if(back!=null){bar.addView(action("‹"){back()},LinearLayout.LayoutParams(dp(46),dp(44)));bar.addView(View(this),LinearLayout.LayoutParams(dp(12),1))}
         bar.addView(label(title,22,fg,true),LinearLayout.LayoutParams(0,-2,1f))
@@ -194,7 +196,7 @@ class MainActivity : Activity() {
         val variables=JSONObject().put("type",type).put("page",page).put("sort",JSONArray().put(sort))
         if(query.isNotBlank())variables.put("search",query)
         if(genre.isNotBlank())variables.put("genre",genre)
-        val q="query($"+"type:MediaType,$"+"page:Int,$"+"sort:[MediaSort],$"+"search:String,$"+"genre:String){Page(page:$"+"page,perPage:20){pageInfo{hasNextPage} media(type:$"+"type,sort:$"+"sort,search:$"+"search,genre:$"+"genre,isAdult:false){"+fields+"}}}"
+        val q="query(\$type:MediaType,\$page:Int,\$sort:[MediaSort],\$search:String,\$genre:String){Page(page:\$page,perPage:20){pageInfo{hasNextPage} media(type:\$type,sort:\$sort,search:\$search,genre:\$genre,isAdult:false){"+fields+"}}}"
         val p=gql(q,variables).getJSONObject("Page")
         val a=p.getJSONArray("media")
         return PageResult((0 until a.length()).mapNotNull{a.optJSONObject(it)?.let(::media)},p.getJSONObject("pageInfo").optBoolean("hasNextPage"))
@@ -392,14 +394,16 @@ class MainActivity : Activity() {
         (v.parent as? android.view.ViewGroup)?.removeView(v)
         root.addView(v,FrameLayout.LayoutParams(-1,-1));shell.visibility=View.GONE
         requestedOrientation=android.content.pm.ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
-        window.insetsController?.hide(WindowInsets.Type.systemBars())
+        if(Build.VERSION.SDK_INT>=30)window.insetsController?.hide(WindowInsets.Type.systemBars())
+        else window.decorView.systemUiVisibility=5894
     }
     private fun endFullscreen(){
         val v=custom?:return
         root.removeView(v);shell.visibility=View.VISIBLE;custom=null
         customCallback?.onCustomViewHidden();customCallback=null
         requestedOrientation=oldOrientation
-        window.insetsController?.show(WindowInsets.Type.systemBars())
+        if(Build.VERSION.SDK_INT>=30)window.insetsController?.show(WindowInsets.Type.systemBars())
+        else window.decorView.systemUiVisibility=0
     }
     private fun directDialog(){
         val input=EditText(this).apply{hint="https://…/video.mp4 or stream.m3u8";inputType=InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_URI}
@@ -522,7 +526,7 @@ class MainActivity : Activity() {
         val start=cal.timeInMillis/1000
         body.addView(label(java.text.DateFormat.getDateInstance().format(cal.time),18,fg,true));gap(body,12);val status=waitText()
         task(token,status,{
-            val q="query($"+"start:Int,$"+"end:Int){Page(perPage:50){airingSchedules(airingAt_greater:$"+"start,airingAt_lesser:$"+"end,sort:TIME){episode airingAt media{"+fields+" isAdult}}}}"
+            val q="query(\$start:Int,\$end:Int){Page(perPage:50){airingSchedules(airingAt_greater:\$start,airingAt_lesser:\$end,sort:TIME){episode airingAt media{"+fields+" isAdult}}}}"
             val a=gql(q,JSONObject().put("start",start).put("end",start+86400)).getJSONObject("Page").getJSONArray("airingSchedules")
             (0 until a.length()).mapNotNull{i->a.optJSONObject(i)?.let{o->o.optJSONObject("media")?.takeUnless{it.optBoolean("isAdult")}?.let{Triple(media(it),o.optInt("episode"),o.optLong("airingAt"))}}}
         },{items->
