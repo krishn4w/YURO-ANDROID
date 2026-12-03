@@ -10,7 +10,7 @@
 ![Build](https://img.shields.io/badge/Studio-v1.0.4-111111?style=for-the-badge)
 ![Design](https://img.shields.io/badge/Design-Monochrome-111111?style=for-the-badge)
 
-[Downloads](#download) · [Features](#the-experience) · [Support](#support)
+[Downloads](#download) · [Features](#the-experience) · [Screenshots](#interface-showcase) · [Support](#support)
 
 </div>
 
@@ -29,6 +29,23 @@ YURO OTAKU Studio brings anime discovery, episodic playback, manga, manhwa and m
 | **Library** | Favorites, watchlists and continue watching or reading. |
 | **Offline** | Eligible saved comic chapters, with batch queues of up to 30 chapters. |
 | **Personalize** | Appearance, reader and player settings. |
+
+## Interface showcase
+
+A look at the Studio v1.0.4 Android interface: glass-inspired navigation, portrait artwork and a monochrome visual system.
+
+<div align="center">
+
+<img src="YURO-screenshots.jpg" alt="YURO OTAKU Studio — eight-screen interface gallery (image upload pending)" width="100%">
+
+</div>
+
+| Discover | Organize |
+| :--- | :--- |
+| Home spotlight and Top 10 | Airing calendar and personal library |
+| Anime and manga catalogues | Offline chapters and YURO Player |
+
+*Screenshots supplied from the running Android app. Third-party playback provider names are redacted in the player preview. Gallery image upload is pending.*
 
 ## Download
 
