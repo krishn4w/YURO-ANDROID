@@ -32,7 +32,7 @@ The interface pairs black-and-white typography, translucent controls and a float
 
 <div align="center">
 
-<img src="YURO-screenshots.jpg" alt="YURO Studio screenshot gallery" width="100%">
+<img src="YURO-screenshots%281%29.jpg" alt="YURO Studio screenshot gallery" width="100%">
 
 </div>
 
