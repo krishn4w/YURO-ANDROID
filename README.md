@@ -1,95 +1,82 @@
 <div align="center">
 
-<img src="assets/yuro-banner.svg" alt="YURO OTAKU Studio" width="100%">
+<img src="assets/yuro-banner.svg" alt="YURO OTAKU Studio — Discover. Watch. Read." width="100%">
 
-# YURO OTAKU Studio
+<h1>YURO OTAKU Studio</h1>
 
-**Your anime and comic universe. One Android app.**
+An Android-first destination for anime, manga and your personal media collection.
 
-![Platform](https://img.shields.io/badge/Android-10%2B-111111?style=for-the-badge)
-![Build](https://img.shields.io/badge/Studio-v1.0.4-111111?style=for-the-badge)
-![Design](https://img.shields.io/badge/Design-Monochrome-111111?style=for-the-badge)
+<a href="https://github.com/krishn4w/YURO-ANDROID/releases"><img src="https://img.shields.io/badge/RELEASES-Explore-171717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Releases"></a>
+<a href="https://github.com/krishn4w/YURO-ANDROID/actions"><img src="https://img.shields.io/badge/BUILDS-Actions-171717?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="Build workflows"></a>
+<a href="https://github.com/krishn4w/YURO-ANDROID/issues"><img src="https://img.shields.io/badge/SUPPORT-Issues-171717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Issues"></a>
 
-[Downloads](#download) · [Features](#the-experience) · [Screenshots](#interface-showcase) · [Support](#support)
-
-</div>
-
----
-
-## The experience
-
-YURO OTAKU Studio brings anime discovery, episodic playback, manga, manhwa and manhua reading, airing schedules and personal libraries together in an Android-first experience. Its core screens are built into the app; certain online playback options use third-party embeds.
-
-| Experience | Highlights |
-| :--- | :--- |
-| **Discover** | Trending, seasonal, top-rated and upcoming titles; portrait artwork and curated shelves. |
-| **Watch** | Episode selection, resume progress and fullscreen on supported playback options. |
-| **Read** | Dedicated comic browsing, chapter lists and a distraction-free vertical reader. |
-| **Calendar** | Date-based airing schedules displayed in local time. |
-| **Library** | Favorites, watchlists and continue watching or reading. |
-| **Offline** | Eligible saved comic chapters, with batch queues of up to 30 chapters. |
-| **Personalize** | Appearance, reader and player settings. |
-
-## Interface showcase
-
-A look at the Studio v1.0.4 Android interface: glass-inspired navigation, portrait artwork and a monochrome visual system.
-
-<div align="center">
-
-<img src="YURO-screenshots.jpg" alt="YURO OTAKU Studio — eight-screen interface gallery (image upload pending)" width="100%">
+[Experience](#experience) · [Get YURO](#get-yuro) · [Engineering](#engineering) · [Contribute](#contribute)
 
 </div>
 
-| Discover | Organize |
+## Experience
+
+<img src="assets/experience.svg" alt="Discover, Watch, Read, Calendar, Library, Offline" width="100%">
+
+| | Studio capabilities |
 | :--- | :--- |
-| Home spotlight and Top 10 | Airing calendar and personal library |
-| Anime and manga catalogues | Offline chapters and YURO Player |
+| **Discovery** | Cinematic spotlight, portrait posters, Top 10, trending titles and genre filters. |
+| **Playback** | Episode navigation, supported sub/dub options, fullscreen and theater controls, direct links and local files. |
+| **Reading** | Manga, manhwa and manhua catalogues, chapter browsing and reading progress. |
+| **Airing calendar** | Date-based episode schedules in local time. |
+| **Personal library** | Watchlist, favorites, history and resume progress. |
+| **Offline reading** | Saved eligible chapters and local CBZ/ZIP import. |
 
-*Screenshots supplied from the running Android app. Third-party playback provider names are redacted in the player preview. Gallery image upload is pending.*
+The interface pairs black-and-white typography, translucent controls and a floating navigation capsule with artwork-led discovery.
 
-## Download
+## Get YURO
 
-**Latest prepared build: v1.0.4** · Android 10 or newer
+| Distribution | Status |
+| :--- | :--- |
+| **Studio v1.0.4** | APK prepared; public release asset not yet attached. |
+| **Native preview** | Separate experimental Android project, API 29+ (Android 10+). |
 
-Visit [GitHub Releases](https://github.com/krishn4w/YURO-ANDROID/releases) for published APKs. The v1.0.4 package is prepared for release; it is not yet attached to a GitHub release.
+**[View releases](https://github.com/krishn4w/YURO-ANDROID/releases)** · **[View build workflows](https://github.com/krishn4w/YURO-ANDROID/actions)**
 
-Once the APK is published:
+When a release APK is available, download it from the release assets and open it on an Android device. Only install packages from sources you trust. Debug builds and differently signed APKs may not update an existing installation.
 
-1. Download the APK under the release's **Assets** section.
-2. Open the downloaded file on your Android device.
-3. Allow installation from that source if prompted.
-4. For an existing compatible signed installation, update in place to retain local data.
+## Engineering
 
-### v1.0.4 — Visual refinement
+<img src="assets/technology.svg" alt="Native preview: Kotlin, C++17/JNI, Android SDK 35, Media3, Gradle and GitHub Actions" width="100%">
 
-- Portrait-focused Home spotlight and vertical poster shelves.
-- Subtle vintage color grading and softer shadows.
-- Refined mobile-oriented artwork presentation.
+The repository contains two earlier development tracks. The latest Studio APK is not currently reproducible from these checked-in sources.
 
-**APK SHA-256**
+| Track | Implementation | Build |
+| :--- | :--- | :--- |
+| Android project archive | Earlier WebView-based application | [Android APK workflow](.github/workflows/build.yml) |
+| Native preview | Kotlin Android Views, C++17/JNI, native playback for supported direct media | [Native APK workflow](.github/workflows/native.yml) |
 
-`04b79159c62e0c7be53a39bf50aea2449abd46d88120de6bea17c4a7998542f3`
+The native preview uses Java 17, Kotlin 2.0.21, Android SDK 35, NDK 27.2.12479018 and CMake 3.22.1. Third-party embedded playback may use a dedicated WebView. See [native development notes](native/README.md) for build requirements and limitations.
 
-## Development
+```text
+YURO-ANDROID/
+├── assets/                       Product documentation graphics
+├── native/                       Kotlin / C++ preview project
+├── .github/workflows/            Android build pipelines
+└── YURO_OTAKU_Android_Project.zip  Earlier Android project
+```
 
-This repository contains earlier Android project files and a Kotlin/C++ native implementation. The prepared Studio v1.0.4 APK should not be assumed to be reproducible from the current repository snapshot. Device-specific layout, live playback and reading availability may vary.
+## Contribute
 
-## Third-party services and content
+Report reproducible issues with the app version, Android version, device model and steps to reproduce. Avoid sharing credentials or private information.
 
-YURO is an independent application. Catalog information, artwork and online playback or reading may rely on third-party services. Availability varies by region, title and service. YURO does not claim ownership of third-party media or include complete episodes or comic chapters in the APK. Use only content and downloads you are authorized to access. Applicable third-party licenses and attribution requirements remain in effect.
+[Report an issue](https://github.com/krishn4w/YURO-ANDROID/issues/new) · [Browse source](https://github.com/krishn4w/YURO-ANDROID/tree/main/native)
 
-## Support
+## Third-party content
 
-Found a bug? [Open an issue](https://github.com/krishn4w/YURO-ANDROID/issues/new) with the app version, device model, Android version and steps to reproduce it. Do not include credentials or private information.
+YURO is an independent application. Online metadata, artwork, reading and playback can depend on third-party services; availability varies. Media remains the property of its respective rights holders. Only access content you are authorized to use. Applicable third-party licenses and attribution requirements remain in effect.
 
 ---
 
 <div align="center">
 
-**YURO OTAKU Studio**
-
-Built around the experience. Designed for the audience.
-
-Maintained by [krishn4w](https://github.com/krishn4w).
+<strong>YURO OTAKU Studio</strong><br>
+Designed for the experience.<br>
+<a href="https://github.com/krishn4w">krishn4w</a>
 
 </div>
