@@ -1,24 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
-<title id="title">YURO OTAKU Studio</title><desc id="desc">Monochrome product identity with a white Y mark and geometric technology motifs.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="title desc">
+<title id="title">YURO OTAKU Studio</title><desc id="desc">Discover. Watch. Read. Android entertainment, designed around you.</desc>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08090b"/><stop offset="1" stop-color="#17191c"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#d4d7dd" stop-opacity=".13"/><stop offset="1" stop-color="#d4d7dd" stop-opacity="0"/></radialGradient>
-<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#363940"/><stop offset="1" stop-color="#111215"/></linearGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#bfc3ca" stroke-opacity=".065"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08090a"/><stop offset="1" stop-color="#1a1c20"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#62666d"/><stop offset=".45" stop-color="#23252a"/><stop offset="1" stop-color="#0a0b0c"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="1"><stop stop-color="#b9bdc5"/><stop offset=".55" stop-color="#4c5058"/><stop offset="1" stop-color="#22242a"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#a4a9b5" stop-opacity=".21"/><stop offset="1" stop-color="#a4a9b5" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfd3dd" stroke-opacity=".055"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="1198" height="468" rx="26"/></clipPath>
 </defs>
-<rect x="1" y="1" width="1278" height="418" rx="27" fill="url(#bg)" stroke="#45474b"/>
-<rect x="24" y="24" width="1232" height="372" rx="18" fill="url(#grid)" stroke="#90959d" stroke-opacity=".13"/>
-<ellipse cx="1058" cy="190" rx="340" ry="195" fill="url(#halo)"/>
-<g fill="none" stroke="#b4b9c3" stroke-opacity=".25"><circle cx="1040" cy="210" r="155"/><circle cx="1040" cy="210" r="133" stroke-dasharray="2 8"/><circle cx="1040" cy="210" r="111"/><path d="M840 210h45m310 0h45M1040 38v17m0 310v17M912 82l18 18m220 220 18 18M912 338l18-18m220-220 18-18"/></g>
-<g font-family="Arial,Helvetica,sans-serif">
-<text x="65" y="77" font-size="14" letter-spacing="5" fill="#a9adb5">YURO / PRODUCT SERIES</text>
-<text x="60" y="180" font-size="92" font-weight="700" letter-spacing="-4" fill="#f7f7f8">YURO OTAKU</text>
-<text x="67" y="231" font-size="24" letter-spacing="13" fill="#bfc2c9">S T U D I O</text>
-<path d="M66 258H784" stroke="#5b5e64"/>
-<text x="66" y="302" font-size="27" fill="#e3e4e7">Discover. Watch. Read.</text>
-<text x="67" y="335" font-size="17" fill="#a4a8af">Android-first entertainment and personal media library</text>
-<text x="66" y="377" font-size="13" letter-spacing="3" fill="#777d86">ANDROID  /  MONOCHROME UI  /  STUDIO v1.0.4</text>
+<g clip-path="url(#clip)">
+<rect width="1200" height="470" fill="url(#bg)"/>
+<rect width="1200" height="470" fill="url(#grid)"/>
+<ellipse cx="950" cy="219" rx="350" ry="260" fill="url(#glow)"/>
+<path d="M747 0L580 470M815 0L648 470M1180 0L1013 470" stroke="#8d929e" stroke-opacity=".10"/>
+<g fill="none" stroke="#b7bdc8" stroke-opacity=".23"><circle cx="930" cy="224" r="194"/><circle cx="930" cy="224" r="174" stroke-dasharray="1 8"/><circle cx="930" cy="224" r="152"/><path d="M718 224h35m354 0h35M930 12v35m0 354v35"/><path d="M780 74l20 20m260 260 20 20M780 374l20-20m260-260 20-20"/></g>
+<g transform="translate(812 106)">
+<rect x="9" y="15" width="236" height="236" rx="68" fill="#000" opacity=".53"/>
+<rect width="236" height="236" rx="68" fill="url(#metal)" stroke="url(#edge)" stroke-width="2"/>
+<rect x="9" y="9" width="218" height="218" rx="60" fill="none" stroke="#d9dce3" stroke-opacity=".17"/>
+<path d="M63 57L118 137L173 57M118 137V185" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<rect x="950" y="120" width="180" height="180" rx="53" fill="url(#glass)" stroke="#a9aeb8" stroke-width="1.5"/>
-<path d="M997 165l43 63 43-63m-43 63v40" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<g font-family="monospace" font-size="11" fill="#9297a0" letter-spacing="2"><text x="930" y="60">01 / IDENTITY</text><text x="1002" y="375">Y–STUDIO</text></g></svg>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="55" y="45" width="12" height="12" rx="6" fill="#eeeeef"/>
+<text x="79" y="56" fill="#aeb1b8" font-size="15" font-weight="bold" letter-spacing="3">YURO / ANDROID EDITION</text>
+<text x="50" y="168" font-size="94" font-weight="bold" letter-spacing="-5" fill="#f8f8f9">YURO</text>
+<text x="50" y="257" font-size="94" font-weight="bold" letter-spacing="-5" fill="#f8f8f9">OTAKU</text>
+<text x="56" y="296" font-size="23" font-weight="bold" letter-spacing="11" fill="#b6b9c1">STUDIO</text>
+<path d="M55 322H648" stroke="#484b51"/>
+<text x="55" y="363" font-size="26" fill="#e9e9eb">Discover. Watch. Read.</text>
+<text x="55" y="394" font-size="17" fill="#aaadb5">Your anime and manga world, in one Android app.</text>
+<text x="55" y="442" font-size="13" fill="#9599a3" letter-spacing="2">01 / PRODUCT SHOWCASE</text>
+<text x="1144" y="442" text-anchor="end" font-size="13" fill="#9599a3" letter-spacing="2">STUDIO · 1.0.4</text>
+</g>
+</g><rect x="1" y="1" width="1198" height="468" rx="26" fill="none" stroke="#555960"/>
+</svg>
