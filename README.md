@@ -6,10 +6,10 @@
 
 An Android-first destination for anime, manga and your personal media collection.
 
-<a href="https://github.com/krishn4w/YURO-ANDROID/releases"><img src="https://img.shields.io/badge/RELEASES-Explore-171717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Releases"></a>
+<a href="https://github.com/krishn4w/YURO-ANDROID/releases/download/v1.0.4/YURO-OTAKU-Studio-v1.0.4.apk"><img src="https://img.shields.io/badge/DOWNLOAD_APK-v1.0.4-171717?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Download APK v1.0.4"></a>
 <a href="https://github.com/krishn4w/YURO-ANDROID/issues"><img src="https://img.shields.io/badge/SUPPORT-Issues-171717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Issues"></a>
 
-[Experience](#experience) · [Download](#download) · [Support](#support)
+[Experience](#experience) · [Screenshots](#screenshots) · [Download](#download) · [Support](#support)
 
 </div>
 
@@ -28,13 +28,23 @@ An Android-first destination for anime, manga and your personal media collection
 
 The interface pairs black-and-white typography, translucent controls and a floating navigation capsule with artwork-led discovery.
 
+## Screenshots
+
+<div align="center">
+
+<img src="YURO-screenshots.jpg" alt="YURO Studio screenshot gallery" width="100%">
+
+</div>
+
 ## Download
 
 **YURO OTAKU Studio v1.0.4**
 
 [View GitHub Releases](https://github.com/krishn4w/YURO-ANDROID/releases)
 
-The Android APK is prepared, but the public release download has not yet been uploaded.
+**[Download APK · 53.3 MB](https://github.com/krishn4w/YURO-ANDROID/releases/download/v1.0.4/YURO-OTAKU-Studio-v1.0.4.apk)**
+
+Open the downloaded APK on your Android device to install.
 
 ## Support
 
