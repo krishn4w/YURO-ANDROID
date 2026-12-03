@@ -1,6 +1,6 @@
 # YURO Native preview
 
-A separate experimental Android implementation with application ID `com.yuro.nativeapp`. The earlier Android project and build workflow remain independent.
+A separate experimental Android implementation with application ID `com.yuro.nativeapp`. The earlier Android project remains independent.
 
 ## Architecture
 
@@ -14,7 +14,7 @@ A separate experimental Android implementation with application ID `com.yuro.nat
 
 Requires Java 17, Gradle 8.9, Android SDK 35, NDK 27.2.12479018 and CMake 3.22.1.
 
-Run the [Build YURO Native APK workflow](../.github/workflows/native.yml), or from this directory:
+From this directory:
 
 ```sh
 gradle --no-daemon :app:assembleDebug
