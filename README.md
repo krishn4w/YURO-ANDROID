@@ -2,8 +2,10 @@
 <img src="assets/yuro-banner.svg" width="100%" alt="YURO OTAKU Studio — official YURO mark, Discover. Watch. Read."/>
 <p><strong>Your world of anime and manga, in one Android app.</strong></p>
 <a href="https://github.com/krishn4w/YURO-ANDROID/releases/download/1.0.6/YURO-OTAKU-Studio-v1.0.6.apk"><img src="assets/download.svg" width="360" alt="Download Studio v1.0.6 APK — 53.3 MB"/></a>
-<p><a href="#on-device">Screenshots</a> · <a href="#experience">Features</a> · <a href="#install">Install</a> · <a href="https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6">Release notes</a></p>
+<p><a href="#interface-gallery">Screenshots</a> · <a href="#experience">Features</a> · <a href="#install">Install</a> · <a href="https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6">Release notes</a></p>
 </div>
+
+<img src="assets/overview.svg" width="100%" alt="Discover, watch, read and collect"/>
 
 ## What's new in v1.0.6
 
@@ -11,15 +13,13 @@
 
 The latest release focuses on the manga reading experience and app settings. [View the official release notes](https://github.com/krishn4w/YURO-ANDROID/releases/tag/1.0.6).
 
-## On device
+## Interface gallery
 
 <a href="assets/screenshots.jpg"><img src="assets/screenshots.jpg" width="100%" alt="Eight actual YURO Android screens"/></a>
 
 <sub>Existing Android app screenshots (from the earlier build) — home, discovery, anime, manga, calendar, library, downloads and player. Open the image for full resolution.</sub>
 
 ## Experience
-
-<img src="assets/experience.svg" width="100%" alt="Discover, Watch, Read, Calendar, Library and Offline"/>
 
 ### 01 — Discover
 Explore trending titles and browse by genre and format. Use the discovery tools to find anime and comics that fit your interests.
@@ -69,3 +69,6 @@ YURO is an independent application. Online metadata, artwork, reading and playba
 ---
 
 <div align="center"><a href="https://github.com/krishn4w"><img src="assets/footer.svg" width="100%" alt="YURO OTAKU Studio — maintained by Krishn4w"/></a><p><a href="https://github.com/krishn4w">Developer portfolio</a> · <a href="https://github.com/krishn4w/Youplay">Youplay</a> · <a href="https://github.com/krishn4w/YROP">YROP</a></p></div>
+
+
+<sub>Part of the [KRISHN4W product collection](https://github.com/krishn4w#products). Documentation refreshed 7 December 2026.</sub>
